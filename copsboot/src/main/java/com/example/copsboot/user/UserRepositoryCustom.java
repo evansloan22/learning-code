@@ -1,4 +1,5 @@
 package com.example.copsboot.user;
 
-public class UserRepositoryCustom {
+public interface UserRepositoryCustom {
+    UserId nextId();
 }

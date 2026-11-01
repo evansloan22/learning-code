@@ -1,4 +1,4 @@
-package com.example.copsboot;
+package com.example.orm.jpa;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;

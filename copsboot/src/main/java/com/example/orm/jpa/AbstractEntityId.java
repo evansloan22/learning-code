@@ -1,4 +1,4 @@
-package com.example.copsboot;
+package com.example.orm.jpa;
 
 import javax.persistence.MappedSuperclass;
 import java.io.Serializable;

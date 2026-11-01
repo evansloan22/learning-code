@@ -1,6 +1,6 @@
-package com.example.copsboot;
+package com.example.copsboot.user;
 
 import org.springframework.data.repository.CrudRepository;
 
-public interface UserRepository extends CrudRepository<User, String> {
+public interface UserRepository extends CrudRepository<User, String>, UserRepositoryCustom {
 }

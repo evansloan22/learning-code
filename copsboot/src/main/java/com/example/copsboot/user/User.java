@@ -1,5 +1,6 @@
-package com.example.copsboot;
+package com.example.copsboot.user;
 
+import com.example.orm.jpa.AbstractEntity;
 import com.sun.istack.NotNull;
 
 import javax.persistence.*;
@@ -8,7 +9,7 @@ import java.util.UUID;
 
 @Entity
 @Table(name = "copsboot_user")
-public class User {
+public class User extends AbstractEntity<UserId> {
     @Id
     private UUID id;
     private String email;
@@ -31,8 +32,8 @@ public class User {
         // Default constructor for JPA
     }
 
-    public User(UUID id, String email, String password, Set<UserRole> roles) {
-        this.id = id;
+    public User(UserId id, String email, String password, Set<UserRole> roles) {
+        super(id);
         this.email = email;
         this.password = password;
         this.roles = roles;

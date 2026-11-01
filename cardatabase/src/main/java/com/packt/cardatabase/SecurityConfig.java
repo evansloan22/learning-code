@@ -66,7 +66,7 @@ public class SecurityConfig {
     }
 
     @Bean
-    public AuthenticationManager authenticationManagerBean(
+    public AuthenticationManager uthenticationManager(
             AuthenticationConfiguration authConfig
     ) throws Exception {
         return authConfig.getAuthenticationManager();

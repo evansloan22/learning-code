@@ -1,5 +1,8 @@
 package com.example.copsboot;
 
+import com.example.copsboot.user.User;
+import com.example.copsboot.user.UserRepository;
+import com.example.copsboot.user.UserRole;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.springframework.beans.factory.annotation.Autowired;

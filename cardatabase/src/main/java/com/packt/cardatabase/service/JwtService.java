@@ -40,7 +40,7 @@ public class JwtService {
             String user = Jwts.parserBuilder()
                     .setSigningKey(key)
                     .build()
-                    .parseClaimsJws(token.replace(PREFIX, ""))
+                    .parseClaimsJws(token.replace(PREFIX, ""))  // parseClaimsJws() はJWTの構造を解析し、署名などを検証します
                     .getBody()
                     .getSubject();
 
