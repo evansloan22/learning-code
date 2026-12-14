@@ -38,4 +38,12 @@ public class AddressController {
         // Implementation for creating an address
         return new ResponseEntity<>(addressList, HttpStatus.OK);
     }
+
+    @GetMapping("/addresses/{addressId}")
+    public ResponseEntity<AddressDTO> getAddresses(@PathVariable Long addressId) {
+        AddressDTO addressDTO = addressService.getAddressesById(addressId);
+
+        // Implementation for creating an address
+        return new ResponseEntity<>(addressDTO, HttpStatus.OK);
+    }
 }
