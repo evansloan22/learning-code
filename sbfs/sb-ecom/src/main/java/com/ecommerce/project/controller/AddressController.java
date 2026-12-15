@@ -46,4 +46,13 @@ public class AddressController {
         // Implementation for creating an address
         return new ResponseEntity<>(addressDTO, HttpStatus.OK);
     }
+
+    @GetMapping("/users/addresses")
+    public ResponseEntity<List<AddressDTO>> getUserAddresses() {
+        User user = authUtil.loggedInUser();
+        List<AddressDTO> addressList = addressService.getUserAddresses(user);
+
+        // Implementation for creating an address
+        return new ResponseEntity<>(addressList, HttpStatus.OK);
+    }
 }
