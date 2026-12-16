@@ -55,4 +55,13 @@ public class AddressController {
         // Implementation for creating an address
         return new ResponseEntity<>(addressList, HttpStatus.OK);
     }
+
+    @PutMapping("/addresses/{addressId}")
+    public ResponseEntity<AddressDTO> updateAddresses(@PathVariable Long addressId
+            , @RequestBody AddressDTO addressDTO) {
+        AddressDTO updatedAddress = addressService.updateAddress(addressId, addressDTO);
+
+        return new ResponseEntity<>(updatedAddress, HttpStatus.OK);
+
+    }
 }
